@@ -1,0 +1,24 @@
+Design Memo
+Why is a graph the right structure to represent a social network?
+Why wouldn’t a list or tree work as well for this?
+What performance or structural trade-offs did you notice when adding friends or printing the network?
+
+A graph is the right data structure for representing a social entwork because it allows people to have 
+multiple connections with eachother. Friendships are bidirectional as our sources said since being 
+friends means both people are connected to eachother. Each person is a node and the friendship as 
+an edge. A graph makes it possible to represent relationships without a specific order or hierarchy. 
+
+A list would not be as effective because it stores information in an order and doesn't have a way of 
+representing the connections between multiple people. A tree also wouldn't effective since organizes 
+information like a hierarchy, which, you don't want to represent friendships. Trees organize information 
+with a root and parent and child relationships. This isn't how real world friendships should be assuming 
+we are presenting healthy human relationships. There shouldn't be one single person at the top of a friendship
+so a graph would be best for representing normal friendships. 
+"Graphs are utilized when we want to have the non-linear structure of connecting data that a tree provides, 
+but we don’t want the hierarchical relationship that this requires."
+
+Some trade offs structurally and performance wise were that the program must visit every person and their friends 
+to display the network. This takes longer as the network grows and grows. So in some ways the program is faster but
+as the list of friends grows, it takes longer to check whether friendships already exist to begin with. I guess looking
+at the output int he terminal, I don't like how the failed cases are pushed to the very top without hint at what failed
+but thats more on me and something I can go back through and change.
